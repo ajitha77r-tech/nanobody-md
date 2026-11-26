@@ -1,31 +1,48 @@
-# nanobody-md
+# Nanobody MD Pipeline
 
-A molecular dynamics workspace for studying nanobody behavior and interactions.
+This project aims to analyze the flexibility and convergence of CDR loops in nanobodies using molecular dynamics (MD) simulations.
 
-## Overview
+## Project Description
 
-This repository is intended to contain scripts, simulation inputs, analysis workflows, and results for nanobody molecular dynamics studies.
+The goal is to set up, run, and analyze MD simulations for 3-5 nanobodies with public structures. The project will include:
 
-## Project Status
-
-This project is in its initial setup stage. Simulation and analysis tooling has not yet been added.
+- Structure preparation using PDBFixer
+- MD simulations using OpenMM
+- Analysis of CDR loop flexibility and convergence using MDAnalysis
 
 ## Getting Started
 
-No dependencies or setup steps are currently defined. Add environment and usage instructions here as the project develops.
+These instructions will help you set up the project and run the simulations on your local machine.
 
-## Repository Structure
+### Prerequisites
 
-The repository structure will be documented as files and workflows are added.
+- Python 3.7+
+- PDBFixer
+- OpenMM
+- MDAnalysis
+
+### Installation
+
+1. Clone the repository:
+
+    ```bash
+    git clone https://github.com/yourusername/nanobody-md-pipeline.git
+    ```
+
+2. Create a virtual environment and activate it:
+
+    ```bash
+    python3 -m venv env
+    source env/bin/activate
+    ```
+
+3. Install the required packages:
+
+    ```bash
+    pip install pdbfixer openmm mdanalysis
+    pip install -r requirements.txt
+    ```
 
 ## Usage
 
-Usage instructions will be provided when the simulation workflow is implemented.
-
-## Contributing
-
-Contributions are welcome. Please open an issue to discuss significant changes before submitting a pull request.
-
-## License
-
-License information has not yet been specified.
+Instructions for running the simulation and analysis scripts will be added here.
