@@ -1,0 +1,6 @@
+pdb_00001g6v_sabdab.cif.gz
+pdb_00001ieh_sabdab.cif.gz
+pdb_000012oy_sabdab.cif.gz
+pdb_000012oz_sabdab.cif.gz
+pdb_000012pb_sabdab.cif.gz
+
